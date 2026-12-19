@@ -161,7 +161,7 @@ export function App() {
     <main>
       <header>
         <p className="eyebrow">Baybay Local Commerce</p>
-        <h1>Baybay Basket</h1>
+        <h1>Bay-Buy</h1>
         <p>Find groceries from verified local businesses in Baybay City.</p>
         {role ? (
           <button onClick={() => void signOut().then(() => setRole(null))}>Sign out</button>

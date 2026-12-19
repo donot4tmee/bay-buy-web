@@ -1,4 +1,4 @@
-# Baybay Basket Web
+# Bay-Buy Web
 
 The web client currently provides public verified-store and product discovery
 against the API's public routes. Set `VITE_API_BASE_URL` before running it
