@@ -1,8 +1,10 @@
 # Bay-Buy Web
 
 The web client currently provides public verified-store and product discovery
-against the API's public routes. Set `VITE_API_BASE_URL` before running it
-against a deployed API; development defaults to `http://localhost:3000`.
+against the API's public routes. For local development, set
+`VITE_API_BASE_URL=/api`; Vite forwards those requests to
+`http://127.0.0.1:3000`. Set `VITE_API_BASE_URL` to the deployed API URL for a
+remote environment.
 
 ```text
 npm install
